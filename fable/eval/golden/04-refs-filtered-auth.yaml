@@ -1,0 +1,17 @@
+# The S4 trap in miniature: 60 near-identical call sites, only 3 pass auth.
+id: refs-filtered-auth
+class: refs-filtered
+query: >-
+  Which call sites of ChargeService.execute call requireScope for an auth check
+  before executing? List only those.
+expected:
+  must_cite:
+    - "fixture-payments@*:src/handlers/h_007.ts:*"
+    - "fixture-payments@*:src/handlers/h_023.ts:*"
+    - "fixture-payments@*:src/handlers/h_041.ts:*"
+  must_not_cite:
+    - "fixture-payments@*:src/handlers/h_000.ts:*"
+    - "fixture-payments@*:src/handlers/h_001.ts:*"
+    - "fixture-payments@*:src/handlers/h_010.ts:*"
+  must_state: ["requireScope"]
+max_cost_usd: 2.00

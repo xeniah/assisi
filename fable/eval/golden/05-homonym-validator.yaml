@@ -1,0 +1,9 @@
+# The S2 trap: Validator exists in both repos with different meanings.
+id: homonym-validator
+class: lookup
+query: "Where is the Validator class that validates payment claims defined?"
+expected:
+  must_cite: ["fixture-payments@*:src/validator.ts:*"]
+  must_not_cite: ["fixture-billing@*:billing/legacy/validator.py:*"]
+  must_state: ["payment"]
+max_cost_usd: 0.75

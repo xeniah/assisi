@@ -1,0 +1,6 @@
+id: overview-billing
+class: overview
+query: "What does the fixture-billing repo do?"
+expected:
+  must_state: ["invoice"]
+max_cost_usd: 0.50

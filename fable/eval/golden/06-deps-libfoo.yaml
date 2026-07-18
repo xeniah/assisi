@@ -1,0 +1,6 @@
+id: deps-libfoo
+class: deps
+query: "Which repos depend on libfoo at a version below 1.0?"
+expected:
+  must_state: ["fixture-billing"]
+max_cost_usd: 0.25

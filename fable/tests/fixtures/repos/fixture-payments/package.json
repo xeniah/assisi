@@ -1,0 +1,4 @@
+{
+  "name": "fixture-payments",
+  "dependencies": {"libfoo": "^1.2.0"}
+}

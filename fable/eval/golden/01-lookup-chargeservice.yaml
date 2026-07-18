@@ -1,0 +1,7 @@
+id: lookup-chargeservice
+class: lookup
+query: "Where is the ChargeService class defined?"
+expected:
+  must_cite: ["fixture-payments@*:src/charge_service.ts:*"]
+  must_state: ["charge_service"]
+max_cost_usd: 0.50

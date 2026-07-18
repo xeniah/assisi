@@ -1,0 +1,7 @@
+id: refs-execute
+class: refs
+query: "Which files contain call sites of ChargeService.execute?"
+expected:
+  must_cite: ["fixture-payments@*:src/handlers/*"]
+  must_state: ["handlers"]
+max_cost_usd: 1.00

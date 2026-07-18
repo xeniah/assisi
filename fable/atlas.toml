@@ -1,0 +1,23 @@
+# Atlas workspace configuration (this checkout doubles as the M0 test workspace)
+workspace = ".atlas"
+default_backend = "claude"
+default_cap_usd = 3.0
+golden_dir = "eval/golden"
+
+[backends.claude]
+kind = "anthropic"
+model = "claude-sonnet-5"
+context_tokens = 200000
+max_output_tokens = 8192
+# ASSUMPTION - verify against current pricing before relying on estimates:
+price_in_per_mtok = 3.0
+price_out_per_mtok = 15.0
+price_cached_in_per_mtok = 0.3
+
+[[repos]]
+id = "fixture-payments"
+path = "tests/fixtures/repos/fixture-payments"
+
+[[repos]]
+id = "fixture-billing"
+path = "tests/fixtures/repos/fixture-billing"

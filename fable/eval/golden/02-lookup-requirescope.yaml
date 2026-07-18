@@ -1,0 +1,7 @@
+id: lookup-requirescope
+class: lookup
+query: "Where is the requireScope function defined and what does it do?"
+expected:
+  must_cite: ["fixture-payments@*:src/auth.ts:*"]
+  must_state: ["scope"]
+max_cost_usd: 0.50

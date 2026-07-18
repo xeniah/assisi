@@ -1,0 +1,8 @@
+id: lookup-legacy-validator
+class: lookup
+query: "Where is the legacy invoice Validator defined?"
+expected:
+  must_cite: ["fixture-billing@*:billing/legacy/validator.py:*"]
+  must_not_cite: ["fixture-payments@*:src/validator.ts:*"]
+  must_state: ["legacy"]
+max_cost_usd: 0.75
